@@ -1,0 +1,1689 @@
+<!DOCTYPE html>
+<!-- Page créée par Océane Langlet -->
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Océane Langlet | Portfolio BTS SIO SLAM</title>
+    <meta name="description" content="Portfolio d’Océane Langlet, étudiante en BTS SIO option SLAM (2025-2027) en recherche d’alternance pour 2027-2028 : projets, stage LUDIK, compétences, veille technologique et CV.">
+    <meta name="author" content="Océane Langlet">
+    <meta name="theme-color" content="#101c15">
+    <meta property="og:title" content="Océane Langlet | Portfolio BTS SIO SLAM">
+    <meta property="og:description" content="Étudiante développeuse informatique, à la recherche d’une alternance 2027-2028.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/profil/oceane-rond.webp">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preload" href="fonts/raleway-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      // Avant d'afficher la page, on remet le thème et la langue choisis la dernière fois
+      try {
+        if (localStorage.getItem("theme") == "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+        if (localStorage.getItem("lang") == "en") {
+          document.documentElement.setAttribute("lang", "en");
+        }
+      } catch (erreur) {
+        // le navigateur refuse le stockage : on ne fait rien
+      }
+    </script>
+  </head>
+
+  <body>
+
+    <!-- Boutons du haut : mode clair ou sombre, et langue -->
+    <div class="ctrl" role="group" aria-label="Préférences">
+      <button type="button" id="themeBtn">Mode clair</button>
+      <button type="button" data-setlang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+
+    <!-- Le menu déroulant -->
+    <nav class="menu" id="menu" data-fr-aria-label="Menu principal" data-en-aria-label="Main menu" aria-label="Menu principal">
+      <p class="menu-nom">Océane Langlet</p>
+      <p class="menu-titre"><span lang="fr">Moi</span><span lang="en">About me</span></p>
+      <ul>
+        <li><a href="#home"><span lang="fr">Accueil</span><span lang="en">Home</span></a></li>
+        <li><a href="#profil"><span lang="fr">Profil</span><span lang="en">About me</span></a></li>
+        <li><a href="#competences"><span lang="fr">Compétences</span><span lang="en">Skills</span></a></li>
+        <li><a href="#parcours"><span lang="fr">Parcours</span><span lang="en">Background</span></a></li>
+      </ul>
+      <p class="menu-titre"><span lang="fr">Mes réalisations</span><span lang="en">My work</span></p>
+      <ul>
+        <li><a href="#ludik"><span lang="fr">Stage LUDIK</span><span lang="en">LUDIK internship</span></a></li>
+        <li><a href="#projets"><span lang="fr">Projets</span><span lang="en">Projects</span></a></li>
+        <li><a href="#stages"><span lang="fr">Autres stages</span><span lang="en">Other internships</span></a></li>
+        <li>
+          <a href="#engagement"><span lang="fr">Engagement &amp;
+            passions</span><span lang="en">Commitment &amp; passions</span></a>
+        </li>
+      </ul>
+      <p class="menu-titre"><span lang="fr">Mon dossier</span><span lang="en">My file</span></p>
+      <ul>
+        <li><a href="#veille"><span lang="fr">Veille technologique</span><span lang="en">Tech watch</span></a></li>
+        <li><a href="#bts"><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span></a></li>
+        <li><a href="#cv"><span lang="fr">Mon CV</span><span lang="en">My CV</span></a></li>
+        <li><a href="#contact"><span lang="fr">Contact</span><span lang="en">Contact</span></a></li>
+      </ul>
+      <a class="menu-cv" href="docs/CV-Oceane-Langlet.pdf" download><span lang="fr">Télécharger mon
+        CV</span><span lang="en">Download my CV</span></a>
+    </nav>
+
+    <!-- Les points de navigation sur le côté -->
+    <ul class="dots" aria-hidden="true">
+      <li><a href="#home" tabindex="-1"><span><span lang="fr">Accueil</span><span lang="en">Home</span></span></a></li>
+      <li><a href="#profil" tabindex="-1"><span><span lang="fr">Profil</span><span lang="en">About me</span></span></a></li>
+      <li>
+        <a href="#competences" tabindex="-1"><span><span lang="fr">Compétences</span><span lang="en">Skills</span></span></a>
+      </li>
+      <li>
+        <a href="#parcours" tabindex="-1"><span><span lang="fr">Parcours</span><span lang="en">Background</span></span></a>
+      </li>
+      <li>
+        <a href="#ludik" tabindex="-1"><span><span lang="fr">Stage LUDIK</span><span lang="en">LUDIK
+          internship</span></span></a>
+      </li>
+      <li>
+        <a href="#projets" tabindex="-1"><span><span lang="fr">Projets</span><span lang="en">Projects</span></span></a>
+      </li>
+      <li>
+        <a href="#stages" tabindex="-1"><span><span lang="fr">Autres
+          stages</span><span lang="en">Other internships</span></span></a>
+      </li>
+      <li>
+        <a href="#engagement" tabindex="-1"><span><span lang="fr">Engagement &amp;
+          passions</span><span lang="en">Commitment &amp; passions</span></span></a>
+      </li>
+      <li>
+        <a href="#veille" tabindex="-1"><span><span lang="fr">Veille
+          technologique</span><span lang="en">Tech watch</span></span></a>
+      </li>
+      <li>
+        <a href="#bts" tabindex="-1"><span><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span></span></a>
+      </li>
+      <li><a href="#cv" tabindex="-1"><span><span lang="fr">Mon CV</span><span lang="en">My CV</span></span></a></li>
+      <li><a href="#contact" tabindex="-1"><span><span lang="fr">Contact</span><span lang="en">Contact</span></span></a></li>
+    </ul>
+    <button type="button" class="to-top" id="toTop">Haut</button>
+
+    <!-- Chaque texte existe en français (lang="fr") et en anglais (lang="en") : seul celui de la langue choisie s'affiche -->
+    <main>
+
+      <!-- Accueil : ma photo, mon nom et le bouton du CV -->
+
+      <section id="home" class="section sec-img bg2">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-8 col-md-offset-2">
+              <img class="hero-photo" src="images/profil/oceane-rond.webp" width="168" height="168" data-fr-alt="Portrait d’Océane Langlet" data-en-alt="Portrait of Océane Langlet" alt="Portrait d’Océane Langlet">
+              <h3>
+                <span lang="fr">Étudiante développeuse informatique</span>
+                <span lang="en">Computer science student developer</span>
+              </h3>
+              <h1><span class="fn">Océane</span>Langlet</h1>
+              <h2 class="rotate">
+                <span lang="fr">Bienvenue sur mon portfolio</span>
+                <span lang="en">Welcome to my portfolio</span>
+              </h2>
+              <p class="intro">
+                <span lang="fr">Étudiante en BTS SIO option SLAM au Centre scolaire Notre-Dame
+                  (Limas), je développe des sites web, des outils et des jeux. Je cherche une
+                  <strong>alternance pour l’année scolaire 2027-2028</strong>.</span>
+                <span lang="en">I am a BTS SIO (SLAM option) student at the Notre-Dame school centre
+                  in Limas. I build websites, tools and games, and I am looking for a
+                  <strong>work-study placement for the 2027-2028 school year</strong>.</span>
+              </p>
+              <p>
+                <a class="btn-o solid" href="#profil"><span lang="fr">Commençons</span><span lang="en">Let’s start</span></a>
+                <a class="btn-o" href="docs/CV-Oceane-Langlet.pdf" download><span lang="fr">Télécharger
+                  mon CV</span><span lang="en">Download my CV</span></a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profil : qui je suis -->
+
+      <section id="profil" class="section sec-solid">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Qui suis-je ?</span><span lang="en">Who am I?</span></h2>
+          <div class="row mt46">
+            <div class="col-md-5">
+              <img class="profil-photo" src="images/profil/oceane.webp" width="900" height="1213" loading="lazy" data-fr-alt="Océane Langlet devant un écran de code, sur fond vert" data-en-alt="Océane Langlet in front of a code screen, on a green background" alt="Océane Langlet devant un écran de code, sur fond vert">
+            </div>
+            <div class="col-md-7">
+              <p>
+                <span lang="fr">Je m’appelle <strong>Océane</strong>, j’ai choisi l’informatique
+                  après un Bac Pro ASSP obtenu avec la mention Très Bien : une vraie
+                  <strong>reconversion</strong>, pour transformer mes passions en métier.</span>
+                <span lang="en">My name is <strong>Océane</strong>. I chose computing after a Bac
+                  Pro ASSP (health and social care) passed with the highest honours: a real
+                  <strong>career change</strong>, to turn my passions into a profession.</span>
+              </p>
+              <p>
+                <span lang="fr">J’aime le design graphique, le développement web et la création de
+                  jeux vidéo. Ce que je préfère, c’est <strong>créer quelque chose de A à Z</strong> :
+                  dessiner, coder, tester, recommencer. Mes jeux, mes cartes et mes sites sont nés
+                  comme ça, souvent en apprenant seule, avec des tutos et beaucoup d’essais.</span>
+                <span lang="en">I love graphic design, web development and video-game creation. What
+                  I like best is <strong>building something from A to Z</strong>: drawing, coding,
+                  testing, starting over. My games, my cards and my websites were born that way, often
+                  by teaching myself with tutorials and lots of trial and error.</span>
+              </p>
+              <ul class="fact-list">
+                <li>
+                  <span class="k"><span lang="fr">Statut</span><span lang="en">Status</span></span>
+                  <span><span lang="fr">Étudiante développeuse
+                    informatique</span><span lang="en">Computer science student
+                    developer</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Recherche</span><span lang="en">Looking for</span></span>
+                  <span><span lang="fr">Alternance pour l’année scolaire
+                    2027-2028</span><span lang="en">Work-study placement for the 2027-2028 school
+                    year</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Domaine</span><span lang="en">Field</span></span>
+                  <span><span lang="fr">Développement informatique</span><span lang="en">Software development</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Spécialisation</span><span lang="en">Focus</span></span>
+                  <span><span lang="fr">Création de sites web · Développement Full
+                    Stack</span><span lang="en">Website creation · Full Stack
+                    development</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Formation</span><span lang="en">Studies</span></span>
+                  <span><span lang="fr">BTS SIO option SLAM (2025-2027, en
+                    cours)</span><span lang="en">BTS SIO, SLAM option (2025-2027,
+                    ongoing)</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Langue</span><span lang="en">Language</span></span>
+                  <span><span lang="fr">Anglais : niveau B2</span><span lang="en">English: B2 level</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Permis</span><span lang="en">Driving licence</span></span>
+                  <span><span lang="fr">Permis B en cours</span><span lang="en">Category B licence in progress</span></span>
+                </li>
+                <li>
+                  <span class="k"><span lang="fr">Secteur</span><span lang="en">Area</span></span>
+                  <span><span lang="fr">69830</span><span lang="en">69830</span></span>
+                </li>
+              </ul>
+              <div class="quote-box">
+                <strong><span lang="fr">Pourquoi le BTS SIO option SLAM ?</span><span lang="en">Why
+                  the BTS SIO, SLAM option?</span></strong>
+                <span lang="fr">Passionnée par les jeux vidéo et le design, j’ai choisi ce BTS pour
+                  transformer mes passions en compétences concrètes. L’informatique me donne de la
+                  créativité, de l’inventivité, et la possibilité de donner vie à des projets uniques.
+                  La spécialité SLAM (<em>Solutions logicielles et applications métiers</em>) touche
+                  au développement d’applications, aux bases de données et à la programmation orientée
+                  objet.</span>
+                <span lang="en">Passionate about video games and design, I chose this BTS to turn my
+                  passions into concrete skills. Computing gives me creativity, inventiveness and the
+                  chance to bring unique projects to life. The SLAM speciality (<em>Software solutions
+                  and business applications</em>) covers application development, databases and
+                  object-oriented programming.</span>
+              </div>
+              <p class="mt22">
+                <a class="btn-o" href="#projets"><span lang="fr">Voir mes
+                  projets</span><span lang="en">See my projects</span></a>
+                <a class="btn-o" href="#contact"><span lang="fr">Me contacter</span><span lang="en">Contact me</span></a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mes compétences -->
+
+      <section id="competences" class="section sec-img bg1">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Mes compétences</span><span lang="en">My skills</span></h2>
+          <p class="sec-lead">
+            <span lang="fr">Ce que j’utilise et ce que j’ai appris, en BTS, en stage et sur mes projets perso.</span>
+            <span lang="en">What I use and what I have learnt, in my BTS, in internships and on my personal projects.</span>
+          </p>
+          <div class="note-level">
+            <span lang="fr"><strong>Pas de barres de pourcentage ici :</strong> mon niveau est celui
+              d’une étudiante de BTS SIO SLAM, et il progresse à chaque projet.</span>
+            <span lang="en"><strong>No percentage bars here:</strong> my level is that of a BTS SIO
+              SLAM student, and it grows with every project.</span>
+          </div>
+          <div class="row">
+            <div class="col-md-6">
+              <div class="skill-group">
+                <h3><span lang="fr">Développement informatique</span><span lang="en">Software development</span></h3>
+                <p class="sub">
+                  <span lang="fr">Je sais créer des sites web, des programmes et des bases de données.</span>
+                  <span lang="en">I can build websites, programs and databases.</span>
+                </p>
+                <span class="chip">C</span>
+                <span class="chip">C++</span>
+                <span class="chip">Java</span>
+                <span class="chip">Python</span>
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">PHP</span>
+                <span class="chip">SQL</span>
+                <span class="chip">MCD / MLD</span>
+                <span class="chip">Blueprint (Unreal Engine 5)</span>
+                <span class="chip">Scratch</span>
+                <span class="chip"><span lang="fr">Création de sites web</span><span lang="en">Website creation</span></span>
+                <span class="chip"><span lang="fr">Création de
+                  programmes</span><span lang="en">Program creation</span></span>
+                <span class="chip"><span lang="fr">Création de bases de
+                  données</span><span lang="en">Database creation</span></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-group">
+                <h3><span lang="fr">Réseaux &amp; systèmes</span><span lang="en">Networks &amp; systems</span></h3>
+                <span class="chip"><span lang="fr">Gestion et maintenance d’un parc
+                  informatique</span><span lang="en">IT fleet management and maintenance</span></span>
+                <span class="chip"><span lang="fr">Installation de
+                  serveurs</span><span lang="en">Server installation</span></span>
+                <span class="chip"><span lang="fr">Installation de
+                  logiciels</span><span lang="en">Software installation</span></span>
+                <span class="chip"><span lang="fr">Virtualisation
+                  (VirtualBox)</span><span lang="en">Virtualisation (VirtualBox)</span></span>
+                <span class="chip">Cisco Packet Tracer</span>
+                <span class="chip">Wireshark</span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-group">
+                <h3><span lang="fr">Cybersécurité</span><span lang="en">Cybersecurity</span></h3>
+                <span class="chip">LAN</span>
+                <span class="chip">WAN</span>
+                <span class="chip">SD-WAN</span>
+                <span class="chip">Firewall</span>
+                <span class="chip">Cloud</span>
+                <span class="chip"><span lang="fr">Dépannage informatique</span><span lang="en">IT
+                  troubleshooting</span></span>
+                <span class="chip"><span lang="fr">Sensibilisation au RGPD</span><span lang="en">GDPR awareness</span></span>
+                <span class="chip"><span lang="fr">Sécurité des données</span><span lang="en">Data security</span></span>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="skill-group">
+                <h3><span lang="fr">Outils maîtrisés</span><span lang="en">Tools I use</span></h3>
+                <span class="chip">Git</span>
+                <span class="chip">GitHub</span>
+                <span class="chip">Claude Code</span>
+                <span class="chip">Antigravity</span>
+                <span class="chip"><span lang="fr">Intelligence artificielle
+                  (IA)</span><span lang="en">Artificial intelligence (AI)</span></span>
+                <span class="chip">Prompt engineering</span>
+                <span class="chip">Unreal Engine 5</span>
+                <span class="chip">Ibis Paint X</span>
+                <span class="chip">Dolibarr</span>
+                <span class="chip">Titan</span>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="skill-group">
+                <h3><span lang="fr">Environnements de travail</span><span lang="en">Work environments</span></h3>
+                <p class="sub">
+                  <span lang="fr">Adaptation et autonomie dans des contextes très différents, grâce à mes stages.</span>
+                  <span lang="en">Adaptability and autonomy in very different settings, thanks to my internships.</span>
+                </p>
+                <span class="chip"><span lang="fr">Associatif</span><span lang="en">Non-profit</span></span>
+                <span class="chip"><span lang="fr">Éducatif</span><span lang="en">Education</span></span>
+                <span class="chip"><span lang="fr">Médical</span><span lang="en">Medical</span></span>
+                <span class="chip"><span lang="fr">Commercial</span><span lang="en">Retail</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mon parcours : diplômes et certifications -->
+
+      <section id="parcours" class="section sec-alt">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Mon parcours</span><span lang="en">My background</span></h2>
+          <p class="sec-lead">
+            <span lang="fr">Formations, diplômes et certifications.</span>
+            <span lang="en">Education, degrees and certifications.</span>
+          </p>
+          <div class="timeline">
+            <div class="tl-item now">
+              <div class="tl-date">2025 – 2027 ·<span lang="fr">en cours</span><span lang="en">ongoing</span></div>
+              <h3>BTS SIO SLAM</h3>
+              <p class="muted mb6">
+                <span lang="fr">Services Informatiques aux Organisations · option Solutions
+                  Logicielles et Applications Métiers</span>
+                <span lang="en">Information Technology Services for Organisations · Software
+                  Solutions and Business Applications option</span>
+              </p>
+              <p>
+                <span lang="fr">Business School, Centre scolaire Notre-Dame · Limas</span>
+                <span lang="en">Business School, Notre-Dame school centre · Limas</span>
+              </p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">2025</div>
+              <h3>
+                <span lang="fr">Bac Pro ASSP · mention Très Bien</span>
+                <span lang="en">Bac Pro ASSP · highest honours</span>
+              </h3>
+              <p>
+                <span lang="fr">Accompagnement, Soins et Services à la Personne. C’est pendant ce
+                  cursus que j’ai fait la plupart de mes stages, avant ma reconversion vers
+                  l’informatique.</span>
+                <span lang="en">Support, care and personal services. Most of my internships took
+                  place during this course, before my switch to computing.</span>
+              </p>
+            </div>
+          </div>
+          <h3 class="center mb24">
+            <span lang="fr">Certifications &amp; langue</span>
+            <span lang="en">Certifications &amp; language</span>
+          </h3>
+          <div class="cert-grid">
+            <div class="cert">
+              <div class="yr">2026–2027</div>
+              <h4><span lang="fr">Certification Voltaire</span><span lang="en">Voltaire certification</span></h4>
+              <span class="chip pending mt8"><span lang="fr">en cours</span><span lang="en">in progress</span></span>
+            </div>
+            <div class="cert">
+              <div class="yr">2026</div>
+              <h4><span lang="fr">Introduction à l’IA moderne</span><span lang="en">Introduction to modern AI</span></h4>
+            </div>
+            <div class="cert">
+              <div class="yr">2025</div>
+              <h4><span lang="fr">Certification Cisco Linux</span><span lang="en">Cisco Linux certification</span></h4>
+            </div>
+            <div class="cert">
+              <div class="yr">2024</div>
+              <h4><span lang="fr">Certification PIX</span><span lang="en">PIX certification</span></h4>
+            </div>
+            <div class="cert">
+              <div class="yr">2023</div>
+              <h4>
+                <span lang="fr">Sauveteur Secouriste du Travail (SST)</span>
+                <span lang="en">Workplace first aid (SST)</span>
+              </h4>
+            </div>
+            <div class="cert">
+              <div class="yr">B2</div>
+              <h4><span lang="fr">Anglais</span><span lang="en">English</span></h4>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mon stage en informatique chez LUDIK, avec le curseur avant / après -->
+
+      <section id="ludik" class="section sec-img bg3">
+        <div class="container">
+          <h2 class="sec-title">
+            <span lang="fr">Mon stage en informatique : LUDIK</span>
+            <span lang="en">My IT internship: LUDIK</span>
+          </h2>
+          <p class="sec-lead">
+            <span lang="fr">La ludothèque LUDIK vend des jeux de société, cartes et puzzles. J’ai
+              refait le design de son site marchand.</span>
+            <span lang="en">The LUDIK game library sells board games, cards and puzzles. I redesigned its online shop.</span>
+          </p>
+          <div >
+            <div class="ludik-head">
+              <div class="logo-tile">
+                <img src="images/stages/ludik-logo.webp" width="180" height="102" data-fr-alt="Logo LUDIK : jeux de société, cartes, puzzles" data-en-alt="LUDIK logo: board games, cards, puzzles" alt="Logo LUDIK : jeux de société, cartes, puzzles">
+              </div>
+              <div class="ludik-meta">
+                <span class="chip"><span lang="fr">Stage · 2026</span><span lang="en">Internship · 2026</span></span>
+                <span class="chip"><span lang="fr">6 semaines</span><span lang="en">6 weeks</span></span>
+                <span class="chip"><span lang="fr">Mise à jour de site web</span><span lang="en">Website update</span></span>
+                <span class="chip pending"><span lang="fr">Projet en
+                  cours</span><span lang="en">Work in progress</span></span>
+                <p class="ludik-texte">
+                  <span lang="fr">Dans le cadre de mon stage, j’ai réalisé une <strong>mise à jour
+                    esthétique et pratique</strong> d’un site de vente de jeux de société pour la
+                    ludothèque LUDIK. Le site comprend <strong>un système de transaction</strong> et
+                    <strong>une base de données dynamique</strong>. Mon défi : créer un nouvel aspect
+                    graphique en respectant la direction et l’âme de la boutique.</span>
+                  <span lang="en">During my internship I carried out an <strong>aesthetic and
+                    practical update</strong> of a board-game shop website for the LUDIK game library.
+                    The site includes <strong>a transaction system</strong> and <strong>a dynamic
+                    database</strong>. My challenge: create a new look while respecting the direction
+                    and the soul of the shop.</span>
+                </p>
+              </div>
+            </div>
+            <div class="pillars">
+              <div class="pillar">
+                <h4><span lang="fr">Esthétique</span><span lang="en">Look &amp; feel</span></h4>
+                <p>
+                  <span lang="fr">Un nouvel aspect graphique pour le site.</span>
+                  <span lang="en">A new graphic look for the site.</span>
+                </p>
+              </div>
+              <div class="pillar">
+                <h4><span lang="fr">Pratique</span><span lang="en">Practical</span></h4>
+                <p>
+                  <span lang="fr">Un site marchand avec transactions et base de données dynamique.</span>
+                  <span lang="en">An online shop with transactions and a dynamic database.</span>
+                </p>
+              </div>
+              <div class="pillar">
+                <h4><span lang="fr">Fidèle à la boutique</span><span lang="en">True to the shop</span></h4>
+                <p>
+                  <span lang="fr">Un design qui respecte la direction et l’âme de LUDIK.</span>
+                  <span lang="en">A design that respects LUDIK’s direction and soul.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="ba-wrap" data-ba>
+            <h3>
+              <em><span lang="fr">Avant</span><span lang="en">Before</span></em>
+              /
+              <em><span lang="fr">Après</span><span lang="en">After</span></em>
+            </h3>
+            <p class="center muted m0">
+              <span lang="fr">Glissez le curseur pour comparer l’ancien site et ma nouvelle version.</span>
+              <span lang="en">Drag the slider to compare the old site with my new version.</span>
+            </p>
+            <div class="ba-legend">
+              <span class="lb"><i></i><span lang="fr"><strong>AVANT</strong> : l’ancien site de
+                LUDIK</span><span lang="en"><strong>BEFORE</strong>: LUDIK’s old website</span></span>
+              <span class="la"><i></i><span lang="fr"><strong>APRÈS</strong> : la nouvelle version
+                que j’ai réalisée</span><span lang="en"><strong>AFTER</strong>: the new version I
+                made</span></span>
+            </div>
+            <div class="ba-tabs" role="group" data-fr-aria-label="Choisir la page à comparer" data-en-aria-label="Choose the page to compare" aria-label="Choisir la page à comparer">
+              <button type="button" class="on" data-id="accueil" aria-pressed="true" data-before="images/ludik/avant-accueil.webp" data-after="images/ludik/apres-accueil.webp"><span lang="fr">Accueil</span><span lang="en">Home
+                page</span></button>
+              <button type="button" data-id="jeu" aria-pressed="false" data-before="images/ludik/avant-jeu.webp" data-after="images/ludik/apres-jeu.webp"><span lang="fr">Fiche
+                d’un jeu</span><span lang="en">Game page</span></button>
+              <button type="button" data-id="catalogue" aria-pressed="false" data-before="images/ludik/avant-catalogue.webp" data-after="images/ludik/apres-catalogue.webp"><span lang="fr">Catalogue</span><span lang="en">Catalogue</span></button>
+            </div>
+            <div class="ba-stage">
+              <img class="ba-after" src="images/ludik/apres-accueil.webp" data-fr-alt="Nouveau site LUDIK (après)" data-en-alt="New LUDIK website (after)" alt="Nouveau site LUDIK (après)">
+              <img class="ba-before" src="images/ludik/avant-accueil.webp" data-fr-alt="Ancien site LUDIK (avant)" data-en-alt="Old LUDIK website (before)" alt="Ancien site LUDIK (avant)">
+              <span class="ba-tag b"><span lang="fr">Avant</span><span lang="en">Before</span><small><span lang="fr">ancien
+                site</span><span lang="en">old site</span></small></span>
+              <span class="ba-tag a"><span lang="fr">Après</span><span lang="en">After</span><small><span lang="fr">ma
+                version</span><span lang="en">my version</span></small></span>
+              <div class="ba-line"><span class="ba-knob">&lsaquo;&rsaquo;</span></div>
+              <input class="ba-range" type="range" min="0" max="100" value="50" data-fr-aria-label="Curseur avant / après" data-en-aria-label="Before / after slider" aria-label="Curseur avant / après">
+            </div>
+            <p class="ba-caption">
+              <span data-cap="accueil"><span lang="fr"><strong>Accueil</strong> : l’ancien site à
+                gauche, ma nouvelle version à droite.</span><span lang="en"><strong>Home
+                page</strong>: the old site on the left, my new version on the right.</span></span>
+              <span data-cap="jeu" hidden><span lang="fr"><strong>Fiche d’un jeu</strong> : l’ancien
+                site à gauche, ma nouvelle version à droite.</span><span lang="en"><strong>Game
+                page</strong>: the old site on the left, my new version on the right.</span></span>
+              <span data-cap="catalogue" hidden><span lang="fr"><strong>Catalogue</strong> :
+                l’ancien site à gauche, ma nouvelle version à
+                droite.</span><span lang="en"><strong>Catalogue</strong>: the old site on the left, my
+                new version on the right.</span></span>
+            </p>
+            <p class="center muted petite-note">
+              <span lang="fr">La nouvelle version n’est pas encore publique : seules ces captures sont visibles.</span>
+              <span lang="en">The new version is not public yet: only these screenshots can be shown.</span>
+            </p>
+          </div>
+          <p class="center mt24">
+            <span class="muted"><span lang="fr">Compétences BTS mobilisées</span><span lang="en">BTS
+              skills involved</span> :</span>
+            <a class="chip" href="#bts"><span lang="fr">Développer une solution
+              applicative</span><span lang="en">Develop an application</span></a>
+            <a class="chip" href="#bts"><span lang="fr">Maintenance
+              évolutive</span><span lang="en">Evolutive maintenance</span></a>
+            <a class="chip" href="#bts"><span lang="fr">Gérer les données</span><span lang="en">Manage data</span></a>
+            <a class="chip" href="#bts"><span lang="fr">Présence en ligne</span><span lang="en">Online presence</span></a>
+            <a class="chip" href="#bts"><span lang="fr">Service informatique</span><span lang="en">IT service</span></a>
+            <a class="chip" href="#bts"><span lang="fr">Mode projet</span><span lang="en">Project mode</span></a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Mes projets : la grille, puis un panneau par projet -->
+
+      <section id="projets" class="section sec-solid">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Mes projets</span><span lang="en">My projects</span></h2>
+          <p class="sec-lead">
+            <span lang="fr">Des sites, des outils et des jeux, faits pour apprendre et pour le
+              plaisir. Mon projet de stage <a href="#ludik">LUDIK</a> a sa propre section
+              au-dessus.</span>
+            <span lang="en">Websites, tools and games, made to learn and for fun. My internship
+              project <a href="#ludik">LUDIK</a> has its own section above.</span>
+          </p>
+          <div class="portfolio-grid">
+            <a class="portfolio-item" href="#p-loup-garou">
+              <img src="images/projets/loup-garou.webp" loading="lazy" alt="">
+              <span class="cap"><span lang="fr">Loup-Garou : l’outil du maître du
+                jeu</span><span lang="en">Werewolf: the game master’s tool</span></span>
+              <span class="portfolio-overlay">
+                <h4>
+                  <span lang="fr">Loup-Garou : l’outil du maître du jeu</span>
+                  <span lang="en">Werewolf: the game master’s tool</span>
+                </h4>
+                <span class="voir"><span lang="fr">Voir le projet</span><span lang="en">See the project</span></span>
+              </span>
+            </a>
+            <a class="portfolio-item" href="#p-fna">
+              <img src="images/projets/fna.webp" loading="lazy" alt="">
+              <span class="cap"><span lang="fr">Five Night Attack (démo)</span><span lang="en">Five
+                Night Attack (demo)</span></span>
+              <span class="portfolio-overlay">
+                <h4><span lang="fr">Five Night Attack (démo)</span><span lang="en">Five Night Attack (demo)</span></h4>
+                <span class="voir"><span lang="fr">Voir le projet</span><span lang="en">See the project</span></span>
+              </span>
+            </a>
+            <a class="portfolio-item" href="#p-hokusai">
+              <img src="images/projets/hokusai.webp" loading="lazy" alt="">
+              <span class="cap"><span lang="fr">Hokusai Art : présenter des
+                œuvres</span><span lang="en">Hokusai Art: showcasing artworks</span></span>
+              <span class="portfolio-overlay">
+                <h4>
+                  <span lang="fr">Hokusai Art : présenter des œuvres</span>
+                  <span lang="en">Hokusai Art: showcasing artworks</span>
+                </h4>
+                <span class="voir"><span lang="fr">Voir le projet</span><span lang="en">See the project</span></span>
+              </span>
+            </a>
+            <a class="portfolio-item" href="#p-nosfilms">
+              <img src="images/projets/nosfilms.webp" loading="lazy" alt="">
+              <span class="cap"><span lang="fr">NosFilms : un catalogue de
+                films</span><span lang="en">NosFilms: a film catalogue</span></span>
+              <span class="portfolio-overlay">
+                <h4>
+                  <span lang="fr">NosFilms : un catalogue de films</span>
+                  <span lang="en">NosFilms: a film catalogue</span>
+                </h4>
+                <span class="voir"><span lang="fr">Voir le projet</span><span lang="en">See the project</span></span>
+              </span>
+            </a>
+            <a class="portfolio-item" href="#p-remix">
+              <img src="images/projets/remix.webp" loading="lazy" alt="">
+              <span class="cap"><span lang="fr">Loups-Garous REMIX : mon jeu de
+                cartes</span><span lang="en">Werewolves REMIX: my card game</span></span>
+              <span class="portfolio-overlay">
+                <h4>
+                  <span lang="fr">Loups-Garous REMIX : mon jeu de cartes</span>
+                  <span lang="en">Werewolves REMIX: my card game</span>
+                </h4>
+                <span class="voir"><span lang="fr">Voir le projet</span><span lang="en">See the project</span></span>
+              </span>
+            </a>
+            <a class="portfolio-item" href="#p-aetherion">
+              <img src="images/projets/aetherion.webp" loading="lazy" alt="">
+              <span class="cap"><span lang="fr">Aetherion Rise : un jeu de plateforme
+                cyberpunk</span><span lang="en">Aetherion Rise: a cyberpunk platformer</span></span>
+              <span class="portfolio-overlay">
+                <h4>
+                  <span lang="fr">Aetherion Rise : un jeu de plateforme cyberpunk</span>
+                  <span lang="en">Aetherion Rise: a cyberpunk platformer</span>
+                </h4>
+                <span class="voir"><span lang="fr">Voir le projet</span><span lang="en">See the project</span></span>
+              </span>
+            </a>
+          </div>
+
+          <article class="proj" id="p-loup-garou">
+            <div class="proj-bg" style="background-image:url('images/projets/loup-garou.webp')" role="img" data-fr-aria-label="Capture d’écran du projet" data-en-aria-label="Project screenshot" aria-label="Capture d’écran du projet">
+            </div>
+            <div class="proj-body">
+              <span class="kicker"><span lang="fr">Python · Outil</span><span lang="en">Python · Tool</span></span>
+              <br>
+              <h3>
+                <span lang="fr">Loup-Garou : l’outil du maître du jeu</span>
+                <span lang="en">Werewolf: the game master’s tool</span>
+              </h3>
+              <div class="tags">
+                <span class="chip">Python</span>
+                <span class="chip"><span lang="fr">Outil de jeu</span><span lang="en">Game tool</span></span>
+                <span class="chip"><span lang="fr">Gestion de parties</span><span lang="en">Match management</span></span>
+              </div>
+              <div lang="fr">
+                <p>
+                  Je voulais un programme à utiliser
+                  <strong>en parallèle du vrai jeu de cartes Loup-Garou</strong>
+                  , pour que le maître du jeu puisse suivre la partie, prendre des notes et éviter les erreurs.
+                </p>
+                <p>
+                  Résultat : un outil en Python qui gère les rôles, les tours et les interactions
+                    entre les joueurs, et qui simplifie la vie de la personne qui anime.
+                </p>
+              </div>
+              <div lang="en">
+                <p>
+                  I wanted a program to use
+                  <strong>alongside the real Werewolf card game</strong>
+                  , so the game master can follow the match, take notes and avoid mistakes.
+                </p>
+                <p>
+                  The result is a Python tool that handles roles, turns and player interactions, and
+                    makes life easier for whoever runs the game.
+                </p>
+              </div>
+              <p class="bts-line">
+                <b><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span> :</b>
+                <span lang="fr">Développer une solution applicative</span>
+                <span lang="en">Develop an application</span>
+                ,
+                <span lang="fr">Service informatique</span>
+                <span lang="en">IT service</span>
+              </p>
+              <div class="btns">
+                <a class="btn-o" target="_blank" rel="noopener" href="https://github.com/ocenalang/Loup_garou-Outil-maitre-du-jeux"><span lang="fr">Voir
+                  sur GitHub</span><span lang="en">View on GitHub</span></a>
+              </div>
+            </div>
+            <span class="proj-num" aria-hidden="true">01</span>
+          </article>
+
+          <article class="proj flip" id="p-fna">
+            <div class="proj-bg" style="background-image:url('images/projets/fna.webp')" role="img" data-fr-aria-label="Capture d’écran du projet" data-en-aria-label="Project screenshot" aria-label="Capture d’écran du projet">
+            </div>
+            <div class="proj-body">
+              <span class="kicker"><span lang="fr">Scratch · Jeu ·
+                Fangame</span><span lang="en">Scratch · Game · Fangame</span></span>
+              <br>
+              <span class="status"><span lang="fr">Démo terminée · jeu complet en
+                cours</span><span lang="en">Demo finished · full game in progress</span></span>
+              <br>
+              <h3><span lang="fr">Five Night Attack (démo)</span><span lang="en">Five Night Attack (demo)</span></h3>
+              <div class="tags">
+                <span class="chip">Scratch</span>
+                <span class="chip">Ibis Paint X</span>
+                <span class="chip"><span lang="fr">Dessin</span><span lang="en">Drawing</span></span>
+                <span class="chip">Sound design</span>
+              </div>
+              <div lang="fr">
+                <p>
+                  Un fangame de la franchise
+                  <em>Five Nights at Freddy’s</em>
+                  (FNAF), une série de jeux d’horreur surtout en point &amp; click.
+                </p>
+                <p>
+                  <strong>Tous les dessins et assets ont été entièrement dessinés par moi sur Ibis
+                    Paint X, sans aucune IA.</strong>
+                  Le sound design vient de bibliothèques en ligne libres de droit (sauf les voice
+                    lines) ; tout le reste est fait par moi.
+                </p>
+              </div>
+              <div lang="en">
+                <p>
+                  A fangame of the
+                  <em>Five Nights at Freddy’s</em>
+                  (FNAF) franchise, a horror series mostly played as point &amp; click.
+                </p>
+                <p>
+                  <strong>Every drawing and asset was entirely drawn by me in Ibis Paint X, with no AI at all.</strong>
+                  The sound design comes from royalty-free online libraries (except the voice
+                    lines); everything else is made by me.
+                </p>
+              </div>
+              <p class="note">
+                <span lang="fr">Projet de fan, sans lien officiel avec la franchise.</span>
+                <span lang="en">Fan project, not officially affiliated with the franchise.</span>
+              </p>
+              <p class="bts-line">
+                <b><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span> :</b>
+                <span lang="fr">Développer une solution applicative</span>
+                <span lang="en">Develop an application</span>
+              </p>
+              <div class="btns">
+                <a class="btn-o" target="_blank" rel="noopener" href="https://ocenalang.github.io/Five_Night_Attack_DEMO/"><span lang="fr">Jouer
+                  à la démo</span><span lang="en">Play the demo</span></a>
+                <a class="btn-o" target="_blank" rel="noopener" href="https://github.com/ocenalang/Five_Night_Attack_DEMO"><span lang="fr">GitHub</span><span lang="en">GitHub</span></a>
+              </div>
+            </div>
+            <span class="proj-num" aria-hidden="true">02</span>
+          </article>
+
+          <article class="proj" id="p-hokusai">
+            <div class="proj-bg" style="background-image:url('images/projets/hokusai.webp')" role="img" data-fr-aria-label="Capture d’écran du projet" data-en-aria-label="Project screenshot" aria-label="Capture d’écran du projet">
+            </div>
+            <div class="proj-body">
+              <span class="kicker"><span lang="fr">Site web ·
+                Présentation</span><span lang="en">Website · Showcase</span></span>
+              <br>
+              <h3>
+                <span lang="fr">Hokusai Art : présenter des œuvres</span>
+                <span lang="en">Hokusai Art: showcasing artworks</span>
+              </h3>
+              <div class="tags">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip"><span lang="fr">Site web</span><span lang="en">Website</span></span>
+                <span class="chip">GitHub Pages</span>
+              </div>
+              <div lang="fr">
+                <p>
+                  Pour pratiquer et
+                  <strong>diversifier mes styles de sites</strong>
+                  , je me suis tournée vers un artiste que j’aime énormément : Hokusai.
+                </p>
+                <p>
+                  Ce site de présentation met en avant ses œuvres dans une ambiance sombre et sobre,
+                    qui laisse toute la place aux estampes.
+                </p>
+              </div>
+              <div lang="en">
+                <p>To practise and<strong>diversify my website styles</strong>, I turned to an artist I love: Hokusai.</p>
+                <p>
+                  This showcase site presents his works in a dark, restrained mood that leaves all the space to the prints.
+                </p>
+              </div>
+              <p class="bts-line">
+                <b><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span> :</b>
+                <span lang="fr">Présence en ligne</span>
+                <span lang="en">Online presence</span>
+              </p>
+              <div class="btns">
+                <a class="btn-o" target="_blank" rel="noopener" href="https://ocenalang.github.io/Hokusai-Art/"><span lang="fr">Voir
+                  le site</span><span lang="en">Visit the site</span></a>
+                <a class="btn-o" target="_blank" rel="noopener" href="https://github.com/ocenalang/Hokusai-Art"><span lang="fr">GitHub</span><span lang="en">GitHub</span></a>
+              </div>
+            </div>
+            <span class="proj-num" aria-hidden="true">03</span>
+          </article>
+
+          <article class="proj flip" id="p-nosfilms">
+            <div class="proj-bg" style="background-image:url('images/projets/nosfilms.webp')" role="img" data-fr-aria-label="Capture d’écran du projet" data-en-aria-label="Project screenshot" aria-label="Capture d’écran du projet">
+            </div>
+            <div class="proj-body">
+              <span class="kicker"><span lang="fr">Site web · Catalogue ·
+                BTS</span><span lang="en">Website · Catalogue · BTS</span></span>
+              <br>
+              <h3>
+                <span lang="fr">NosFilms : un catalogue de films</span>
+                <span lang="en">NosFilms: a film catalogue</span>
+              </h3>
+              <div class="tags">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip"><span lang="fr">Catalogue</span><span lang="en">Catalogue</span></span>
+                <span class="chip"><span lang="fr">Style rétro</span><span lang="en">Retro style</span></span>
+                <span class="chip">GitHub Pages</span>
+              </div>
+              <div lang="fr">
+                <p>Un site catalogue réalisé<strong>dans le cadre de ma formation BTS SIO</strong>.</p>
+                <p>
+                  J’ai choisi un style un peu plus rétro : le site reprend plusieurs de mes films
+                    préférés, avec pour chacun un résumé et ma critique.
+                </p>
+              </div>
+              <div lang="en">
+                <p>A catalogue website made<strong>as part of my BTS SIO course</strong>.</p>
+                <p>
+                  I went for a slightly more retro style: the site features several of my favourite
+                    films, each with a summary and my own review.
+                </p>
+              </div>
+              <p class="bts-line">
+                <b><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span> :</b>
+                <span lang="fr">Présence en ligne</span>
+                <span lang="en">Online presence</span>
+              </p>
+              <div class="btns">
+                <a class="btn-o" target="_blank" rel="noopener" href="https://ocenalang.github.io/TP_Film/"><span lang="fr">Voir
+                  le site</span><span lang="en">Visit the site</span></a>
+                <a class="btn-o" target="_blank" rel="noopener" href="https://github.com/ocenalang/TP_Film"><span lang="fr">GitHub</span><span lang="en">GitHub</span></a>
+              </div>
+            </div>
+            <span class="proj-num" aria-hidden="true">04</span>
+          </article>
+
+          <article class="proj" id="p-remix">
+            <div class="proj-bg" style="background-image:url('images/projets/remix.webp')" role="img" data-fr-aria-label="Capture d’écran du projet" data-en-aria-label="Project screenshot" aria-label="Capture d’écran du projet">
+            </div>
+            <div class="proj-body">
+              <span class="kicker"><span lang="fr">Site web · Création · Jeu de
+                cartes</span><span lang="en">Website · Creation · Card game</span></span>
+              <br>
+              <h3>
+                <span lang="fr">Loups-Garous REMIX : mon jeu de cartes</span>
+                <span lang="en">Werewolves REMIX: my card game</span>
+              </h3>
+              <div class="tags">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip"><span lang="fr">Illustration à la main</span><span lang="en">Hand-drawn art</span></span>
+                <span class="chip">GitHub Pages</span>
+              </div>
+              <div lang="fr">
+                <p>
+                  J’adore créer de nouvelles choses et les relier à ma passion pour l’informatique. J’ai imaginé
+                  <strong>mon propre jeu de cartes inspiré du Loup-Garou</strong>
+                  , entièrement dessiné à la main.
+                </p>
+                <p>Ce site raconte mon processus créatif : la création des cartes et l’explication de chaque rôle.</p>
+              </div>
+              <div lang="en">
+                <p>
+                  I love creating new things and linking them to my passion for computing. I came up with
+                  <strong>my own card game inspired by Werewolf</strong>
+                  , entirely hand-drawn.
+                </p>
+                <p>This site tells the story of my creative process: how the cards were made and what each role does.</p>
+              </div>
+              <p class="bts-line">
+                <b><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span> :</b>
+                <span lang="fr">Présence en ligne</span>
+                <span lang="en">Online presence</span>
+              </p>
+              <div class="btns">
+                <a class="btn-o" target="_blank" rel="noopener" href="https://ocenalang.github.io/Loups-Garous-REMIX/#accueil"><span lang="fr">Voir
+                  le site</span><span lang="en">Visit the site</span></a>
+                <a class="btn-o" target="_blank" rel="noopener" href="https://github.com/ocenalang/Loups-Garous-REMIX"><span lang="fr">GitHub</span><span lang="en">GitHub</span></a>
+              </div>
+            </div>
+            <img class="proj-extra" src="images/projets/remix-cartes.webp" loading="lazy" alt="">
+            <span class="proj-num" aria-hidden="true">05</span>
+          </article>
+
+          <article class="proj flip" id="p-aetherion">
+            <div class="proj-bg" style="background-image:url('images/projets/aetherion.webp')" role="img" data-fr-aria-label="Capture d’écran du projet" data-en-aria-label="Project screenshot" aria-label="Capture d’écran du projet">
+            </div>
+            <div class="proj-body">
+              <span class="kicker"><span lang="fr">Unreal Engine 5 · Blueprint · Jeu
+                vidéo</span><span lang="en">Unreal Engine 5 · Blueprint · Video game</span></span>
+              <br>
+              <span class="status"><span lang="fr">En développement</span><span lang="en">In development</span></span>
+              <br>
+              <h3>
+                <span lang="fr">Aetherion Rise : un jeu de plateforme cyberpunk</span>
+                <span lang="en">Aetherion Rise: a cyberpunk platformer</span>
+              </h3>
+              <div class="tags">
+                <span class="chip">Unreal Engine 5</span>
+                <span class="chip">Blueprint</span>
+                <span class="chip">C++</span>
+                <span class="chip">Game design</span>
+                <span class="chip"><span lang="fr">Pixel art</span><span lang="en">Pixel art</span></span>
+              </div>
+              <div lang="fr">
+                <p>
+                  Un jeu de plateforme de type
+                  <em>Only-Up</em>
+                  en univers cyberpunk : on incarne
+                  <strong>un chat, inspiré de Stray</strong>
+                  , qui doit surmonter des épreuves pour monter toujours plus haut.
+                </p>
+                <p>
+                  J’ai toujours aimé me lancer dans des projets pour apprendre seule : avec des
+                    tutos YouTube et mes connaissances, j’ai réalisé ce jeu avec le système
+                  <strong>Blueprint d’Unreal Engine 5</strong>
+                  (qui repose sur le C++).
+                </p>
+                <p>
+                  Le design des personnages et des niveaux est de moi. Les fonds et obstacles
+                    actuels viennent de bibliothèques Patreon et seront remplacés par mes propres
+                    créations.
+                </p>
+              </div>
+              <div lang="en">
+                <p>
+                  An
+                  <em>Only-Up</em>
+                  style platformer in a cyberpunk world: you play
+                  <strong>a cat, inspired by Stray</strong>
+                  , who must get through trials to climb ever higher.
+                </p>
+                <p>
+                  I have always liked starting projects to learn on my own: with YouTube tutorials
+                    and what I already knew, I built this game with
+                  <strong>Unreal Engine 5’s Blueprint system</strong>
+                  (which is built on C++).
+                </p>
+                <p>
+                  The character and level design is mine. The current backgrounds and obstacles come
+                    from Patreon libraries and will be replaced by my own creations.
+                </p>
+              </div>
+              <p class="note">
+                <span lang="fr">Projet en cours : pas de lien public pour l’instant.</span>
+                <span lang="en">Work in progress: no public link yet.</span>
+              </p>
+              <p class="bts-line">
+                <b><span lang="fr">Compétences BTS</span><span lang="en">BTS skills</span> :</b>
+                <span lang="fr">Développer une solution applicative</span>
+                <span lang="en">Develop an application</span>
+                ,
+                <span lang="fr">Développement professionnel</span>
+                <span lang="en">Professional development</span>
+              </p>
+            </div>
+            <img class="proj-extra wide" src="images/projets/aetherion-menu.webp" loading="lazy" alt="">
+            <span class="proj-num" aria-hidden="true">06</span>
+          </article>
+          <p class="center mt34">
+            <a class="btn-o" target="_blank" rel="noopener" href="https://github.com/ocenalang"><span lang="fr">Tous
+              mes dépôts sur GitHub</span><span lang="en">All my repositories on GitHub</span></a>
+          </p>
+        </div>
+      </section>
+
+      <!-- Mes autres stages -->
+
+      <section id="stages" class="section sec-img bg1">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Mes autres stages</span><span lang="en">My other internships</span></h2>
+          <p class="sec-lead">
+            <span lang="fr">Réalisés <strong>avant ma reconversion</strong> vers l’informatique,
+              pendant mon Bac Pro ASSP. <a href="#ludik">LUDIK</a> reste mon seul stage en
+              informatique, mais ceux-ci comptent aussi.</span>
+            <span lang="en">Done <strong>before my career change</strong> to computing, during my
+              Bac Pro ASSP. <a href="#ludik">LUDIK</a> is still my only IT internship, but these count
+              too.</span>
+          </p>
+          <div class="learn-grid">
+            <div class="pillar">
+              <h4><span lang="fr">Autonomie</span><span lang="en">Autonomy</span></h4>
+              <p>
+                <span lang="fr">Savoir m’organiser et prendre des initiatives, seule comme en équipe.</span>
+                <span lang="en">Knowing how to organise myself and take initiative, alone or in a team.</span>
+              </p>
+            </div>
+            <div class="pillar">
+              <h4><span lang="fr">Aisance dans des domaines variés</span><span lang="en">Ease in varied fields</span></h4>
+              <p>
+                <span lang="fr">Me sentir à l’aise dans beaucoup de milieux différents : soin,
+                  éducation, vente, associatif.</span>
+                <span lang="en">Feeling at ease in many different settings: care, education, retail, non-profit work.</span>
+              </p>
+            </div>
+            <div class="pillar">
+              <h4><span lang="fr">Connaître les futurs utilisateurs</span><span lang="en">Knowing future users</span></h4>
+              <p>
+                <span lang="fr">Avoir vu le <strong>vrai besoin</strong> et le fonctionnement de
+                  plusieurs secteurs : c’est une clientèle potentielle que je comprends de
+                  l’intérieur.</span>
+                <span lang="en">Having seen the <strong>real needs</strong> and workings of several
+                  sectors: a potential clientele I understand from the inside.</span>
+              </p>
+            </div>
+          </div>
+          <div class="intern-grid">
+            <div class="intern">
+              <div class="logo-tile">
+                <img src="images/stages/escampette.webp" loading="lazy" alt="Association GEM · L’Escampette">
+              </div>
+              <div>
+                <h4>Association GEM · L’Escampette</h4>
+                <p class="meta">Limas ·<span lang="fr">9 semaines</span><span lang="en">9 weeks</span></p>
+                <p><span lang="fr">Animation</span><span lang="en">Activity leading</span></p>
+                <span class="dom"><span lang="fr">Associatif</span><span lang="en">Non-profit</span></span>
+              </div>
+            </div>
+            <div class="intern">
+              <div class="logo-tile"><img src="images/stages/dethel.webp" loading="lazy" alt="EHPAD Marguerite Dethel"></div>
+              <div>
+                <h4>EHPAD Marguerite Dethel</h4>
+                <p class="meta">Tassin ·<span lang="fr">3 semaines</span><span lang="en">3 weeks</span></p>
+                <p><span lang="fr">Soins</span><span lang="en">Care</span></p>
+                <span class="dom"><span lang="fr">Médical</span><span lang="en">Medical</span></span>
+              </div>
+            </div>
+            <div class="intern">
+              <div class="logo-tile"><img src="images/stages/onela.webp" loading="lazy" alt="ONELA · aide à domicile"></div>
+              <div>
+                <h4>ONELA · aide à domicile</h4>
+                <p class="meta">Belleville-en-Beaujolais ·<span lang="fr">4 semaines</span><span lang="en">4 weeks</span></p>
+                <p><span lang="fr">Ménage et soins</span><span lang="en">Housekeeping and care</span></p>
+                <span class="dom"><span lang="fr">Médical</span><span lang="en">Medical</span></span>
+              </div>
+            </div>
+            <div class="intern">
+              <div class="logo-tile"><img src="images/stages/hno.webp" loading="lazy" alt="EHPAD HNO"></div>
+              <div>
+                <h4>EHPAD HNO</h4>
+                <p class="meta">Belleville-en-Beaujolais ·<span lang="fr">4 semaines</span><span lang="en">4 weeks</span></p>
+                <p><span lang="fr">Animation</span><span lang="en">Activity leading</span></p>
+                <span class="dom"><span lang="fr">Médical</span><span lang="en">Medical</span></span>
+              </div>
+            </div>
+            <div class="intern">
+              <div class="logo-tile">
+                <img src="images/stages/cours-perrier.webp" loading="lazy" alt="École privée maternelle · Cours Perrier">
+              </div>
+              <div>
+                <h4>École privée maternelle · Cours Perrier</h4>
+                <p class="meta">Villefranche-sur-Saône ·<span lang="fr">4 semaines</span><span lang="en">4 weeks</span></p>
+                <p><span lang="fr">ATSEM</span><span lang="en">Nursery school assistant (ATSEM)</span></p>
+                <span class="dom"><span lang="fr">Éducatif</span><span lang="en">Education</span></span>
+              </div>
+            </div>
+            <div class="intern">
+              <div class="logo-tile"><img src="images/stages/france-macaron.webp" loading="lazy" alt="France Macaron"></div>
+              <div>
+                <h4>France Macaron</h4>
+                <p class="meta">Fareins ·<span lang="fr">3 semaines</span><span lang="en">3 weeks</span></p>
+                <p><span lang="fr">Gestion des ventes</span><span lang="en">Sales management</span></p>
+                <span class="dom"><span lang="fr">Commercial</span><span lang="en">Retail</span></span>
+              </div>
+            </div>
+            <div class="intern">
+              <div class="logo-tile">
+                <img src="images/stages/serres-caladoises.webp" loading="lazy" alt="Serres Caladoises">
+              </div>
+              <div>
+                <h4>Serres Caladoises</h4>
+                <p class="meta">Arnas ·<span lang="fr">3 semaines</span><span lang="en">3 weeks</span></p>
+                <p>
+                  <span lang="fr">Gestion des rayons d’un magasin d’horticulture</span>
+                  <span lang="en">Managing the shelves of a garden centre</span>
+                </p>
+                <span class="dom"><span lang="fr">Commercial</span><span lang="en">Retail</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Engagement et centres d'intérêt -->
+
+      <section id="engagement" class="section sec-solid">
+        <div class="container">
+          <h2 class="sec-title">
+            <span lang="fr">Engagement &amp; passions</span>
+            <span lang="en">Commitment &amp; passions</span>
+          </h2>
+          <p class="sec-lead">
+            <span lang="fr">Ce que je fais en dehors des écrans de code (ou presque).</span>
+            <span lang="en">What I do away from the code editor (or almost).</span>
+          </p>
+          <div class="row">
+            <div class="col-md-4 mb24">
+              <div class="card-o eng-card">
+                <div class="logo-tile"><img src="images/stages/escampette.webp" loading="lazy" alt="GEM L’Escampette"></div>
+                <h3>GEM L’Escampette</h3>
+                <p>
+                  <span lang="fr">Groupe d’Entraide Mutuelle à Limas, une association pour des
+                    personnes en situation d’isolement ou confrontées à des difficultés
+                    psychiques.</span>
+                  <span lang="en">A mutual-support group in Limas: a non-profit for people who are
+                    isolated or facing psychological difficulties.</span>
+                </p>
+                <p class="muted">
+                  <span lang="fr">Activités : peinture, théâtre, jeux de société, gym douce,
+                    ateliers créatifs, randonnées, langue des signes…</span>
+                  <span lang="en">Activities: painting, theatre, board games, gentle gym, creative
+                    workshops, hiking, sign language…</span>
+                </p>
+                <p>
+                  <strong><span lang="fr">Je reste fidèle à cette association, en stage ou en
+                    dehors.</span><span lang="en">I stay loyal to this association, during an
+                    internship or outside of it.</span></strong>
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 mb24">
+              <div class="card-o">
+                <h3>Relaxlamp</h3>
+                <p>
+                  <span class="chip"><span lang="fr">Mini-entreprise</span><span lang="en">Student company</span></span>
+                  <span class="chip">2022</span>
+                  <span class="chip"><span lang="fr">1 an</span><span lang="en">1 year</span></span>
+                </p>
+                <p>
+                  <span lang="fr">Pendant un an, j’ai participé avec mes camarades de classe à une
+                    mini-entreprise : <strong>Relaxlamp</strong>. Mon rôle : la réalisation du
+                    <strong>design</strong>.</span>
+                  <span lang="en">For a year, I took part with my classmates in a student company:
+                    <strong>Relaxlamp</strong>. My role: creating the <strong>design</strong>.</span>
+                </p>
+                <p class="muted">
+                  <span lang="fr">Ma première expérience de projet en équipe, déjà autour de la création.</span>
+                  <span lang="en">My first team-project experience, already built around creation.</span>
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4 mb24">
+              <div class="card-o">
+                <h3><span lang="fr">Centres d’intérêt</span><span lang="en">Interests</span></h3>
+                <h4><span lang="fr">L’art</span><span lang="en">Art</span></h4>
+                <p>
+                  <span class="chip"><span lang="fr">Peinture</span><span lang="en">Painting</span></span>
+                  <span class="chip"><span lang="fr">Dessin au feutre</span><span lang="en">Marker drawing</span></span>
+                  <span class="chip"><span lang="fr">Dessin au crayon</span><span lang="en">Pencil drawing</span></span>
+                  <span class="chip"><span lang="fr">Dessin graphique</span><span lang="en">Graphic drawing</span></span>
+                </p>
+                <h4><span lang="fr">L’informatique</span><span lang="en">Computing</span></h4>
+                <p>
+                  <span class="chip"><span lang="fr">Création de jeux
+                    vidéo</span><span lang="en">Video-game creation</span></span>
+                </p>
+                <p class="muted">
+                  <span lang="fr">Les deux se rejoignent dans mes projets : tout ce que je dessine,
+                    je finis par le coder.</span>
+                  <span lang="en">The two meet in my projects: whatever I draw, I end up coding.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ma veille technologique -->
+
+      <section id="veille" class="section sec-img bg2">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Ma veille technologique</span><span lang="en">My technology watch</span></h2>
+          <p class="sec-lead">
+            <span lang="fr">Sujet : <strong>les frameworks de modding et leur impact sur le
+              développement logiciel</strong>. Cette veille évoluera au fil de ma formation.</span>
+            <span lang="en">Topic: <strong>modding frameworks and their impact on software
+              development</strong>. This watch will evolve throughout my studies.</span>
+            <br>
+            <span class="chip soft mt10"><span lang="fr">Dernière mise à jour : novembre
+              2026</span><span lang="en">Last updated: November 2026</span></span>
+          </p>
+          <div class="problem">
+            <small><span lang="fr">Problématique</span><span lang="en">Research question</span></small>
+            <span lang="fr">En quoi les frameworks de modding comme Forge et Fabric influencent-ils
+              les pratiques et les méthodes du développement logiciel ?</span>
+            <span lang="en">How do modding frameworks such as Forge and Fabric influence software
+              development practices and methods?</span>
+          </div>
+          <div class="row">
+            <div class="col-md-6 mb18">
+              <div class="card-o">
+                <h3><span lang="fr">Le modding, c’est quoi ?</span><span lang="en">What is modding?</span></h3>
+                <p>
+                  <span lang="fr">Modifier un logiciel pour <strong>ajouter du contenu ou changer
+                    son fonctionnement</strong>. Sur Minecraft Java Edition, les mods sont souvent
+                    écrits en Java et s’ajoutent au jeu de base sans toucher à son code source : on
+                    garde une version stable tout en ajoutant des fonctionnalités.</span>
+                  <span lang="en">Modifying software to <strong>add content or change how it
+                    works</strong>. In Minecraft Java Edition, mods are often written in Java and
+                    added on top of the base game without touching its source code: you keep a stable
+                    version while adding features.</span>
+                </p>
+                <p>
+                  <span lang="fr">La pratique repose beaucoup sur la communauté, et elle a fini par
+                    introduire des méthodes proches de celles des logiciels professionnels.</span>
+                  <span lang="en">The practice relies heavily on the community, and it ended up
+                    introducing methods close to those of professional software.</span>
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6 mb18">
+              <div class="card-o">
+                <h3><span lang="fr">Le rôle d’un framework</span><span lang="en">What a framework does</span></h3>
+                <p>
+                  <span lang="fr">Un framework de modding est un <strong>intermédiaire entre le jeu
+                    et le code du développeur</strong> : il apporte une couche d’abstraction.</span>
+                  <span lang="en">A modding framework is an <strong>intermediary between the game
+                    and the developer’s code</strong>: it adds a layer of abstraction.</span>
+                </p>
+                <ul class="liste">
+                  <li>
+                    <span lang="fr"><strong>Une API</strong> pour créer blocs, objets et événements
+                      sans toucher au code interne.</span>
+                    <span lang="en"><strong>An API</strong> to create blocks, items and events
+                      without touching the internal code.</span>
+                  </li>
+                  <li>
+                    <span lang="fr"><strong>Un système d’événements</strong> : le mod écoute ce que
+                      fait le jeu et réagit.</span>
+                    <span lang="en"><strong>An event system</strong>: the mod listens to what the
+                      game does and reacts.</span>
+                  </li>
+                  <li>
+                    <span lang="fr"><strong>Le chargement des mods</strong>, avec vérification de leur compatibilité.</span>
+                    <span lang="en"><strong>Mod loading</strong>, with compatibility checks.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="vs">
+            <div class="card-o">
+              <h3>Forge</h3>
+              <ul class="liste">
+                <li>
+                  <span lang="fr">Le plus ancien, très utilisé.</span>
+                  <span lang="en">The oldest, very widely used.</span>
+                </li>
+                <li>
+                  <span lang="fr">API complète, cadre solide et guidé.</span>
+                  <span lang="en">Full API, solid and guided framework.</span>
+                </li>
+                <li>
+                  <span lang="fr">Adapté aux mods complexes (nouveaux systèmes de jeu, mécaniques avancées).</span>
+                  <span lang="en">Suited to complex mods (new game systems, advanced mechanics).</span>
+                </li>
+                <li><span lang="fr">Apprentissage plus long.</span><span lang="en">Longer learning curve.</span></li>
+              </ul>
+            </div>
+            <div class="card-o">
+              <h3>Fabric</h3>
+              <ul class="liste">
+                <li>
+                  <span lang="fr">Plus récent, léger et rapide.</span>
+                  <span lang="en">Newer, lightweight and fast.</span>
+                </li>
+                <li>
+                  <span lang="fr">Repose sur les <em>mixins</em> : on modifie le comportement du jeu sans grosse API.</span>
+                  <span lang="en">Relies on <em>mixins</em>: you change the game’s behaviour without a big API.</span>
+                </li>
+                <li>
+                  <span lang="fr">Plus de liberté et de contrôle, mais il faut mieux comprendre le jeu.</span>
+                  <span lang="en">More freedom and control, but you need to understand the game better.</span>
+                </li>
+                <li>
+                  <span lang="fr">Souvent choisi pour les performances et les mods simples.</span>
+                  <span lang="en">Often chosen for performance and simpler mods.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-o carte-large">
+            <h3><span lang="fr">Ce que j’en retiens</span><span lang="en">My takeaways</span></h3>
+            <p>
+              <span lang="fr">Les mods Forge ne fonctionnent pas avec Fabric : l’écosystème est
+                séparé. Des projets comme <strong>Balm</strong> permettent pourtant de créer des mods
+                compatibles avec plusieurs loaders.</span>
+              <span lang="en">Forge mods do not work with Fabric: the ecosystem is split. Projects
+                like <strong>Balm</strong> nevertheless make it possible to build mods that work with
+                several loaders.</span>
+            </p>
+            <p class="m0">
+              <span lang="fr">Au fond, ce fonctionnement ressemble au développement logiciel
+                classique : on utilise des <strong>bibliothèques, des API et des systèmes
+                modulaires</strong> pour organiser le code. Choisir Forge ou Fabric, c’est déjà
+                choisir une façon de concevoir un projet.</span>
+              <span lang="en">At heart, this works like classic software development: you use
+                <strong>libraries, APIs and modular systems</strong> to organise code. Choosing Forge
+                or Fabric is already choosing a way of designing a project.</span>
+            </p>
+          </div>
+          <div class="row">
+            <div class="col-md-6 mb18">
+              <div class="card-o">
+                <h3><span lang="fr">Mes sources</span><span lang="en">My sources</span></h3>
+                <ul class="sources liste">
+                  <li>
+                    <a target="_blank" rel="noopener" href="https://minecraft.fr/balm-developpez-des-mods-minecraft-compatibles-forge-fabric-et-neoforge/">minecraft.fr
+                      : Balm</a>
+                  </li>
+                  <li>
+                    <a target="_blank" rel="noopener" href="https://supercraft.host/wiki/minecraft/modding_guide/">supercraft.host
+                      : modding guide</a>
+                  </li>
+                  <li>
+                    <a target="_blank" rel="noopener" href="https://fr.wikipedia.org/wiki/Modding">Wikipédia : Modding</a>
+                  </li>
+                  <li><a target="_blank" rel="noopener" href="https://fabricmc.net">fabricmc.net</a></li>
+                  <li>
+                    <a target="_blank" rel="noopener" href="https://github.com/SpongePowered/Mixin">GitHub
+                      : SpongePowered/Mixin</a>
+                  </li>
+                  <li>
+                    <a target="_blank" rel="noopener" href="https://www.curseforge.com/minecraft/search?class=mc-mods&amp;page=1&amp;pageSize=20&amp;sortBy=relevancy">CurseForge
+                      : mods Minecraft</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-md-6 mb18">
+              <div class="card-o">
+                <h3><span lang="fr">Lire la veille complète</span><span lang="en">Read the full report</span></h3>
+                <p>
+                  <span lang="fr">Le document complet (introduction, problématique, trois parties et
+                    sources) est disponible en téléchargement. <span class="muted">Il est rédigé en
+                    français.</span></span>
+                  <span lang="en">The full document (introduction, research question, three parts
+                    and sources) is available to download. <span class="muted">It is written in
+                    French.</span></span>
+                </p>
+                <a class="btn-o solid" href="docs/Veille-technologique-modding.pdf" target="_blank" rel="noopener">PDF</a>
+                <a class="btn-o" href="docs/Veille-technologique-modding.docx" download>Word</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Tableau des compétences du BTS -->
+
+      <section id="bts" class="section sec-alt">
+        <div class="container">
+          <h2 class="sec-title">
+            <span lang="fr">Mon parcours de professionnalisation</span>
+            <span lang="en">My professional pathway</span>
+          </h2>
+          <p class="sec-lead">
+            <span lang="fr">Le BTS SIO demande un portfolio qui retrace le parcours et indique, pour
+              chaque réalisation, les <strong>compétences mobilisées</strong>. Voici la synthèse :
+              pour chaque compétence des trois blocs du référentiel (épreuves E4, E5 et E6, option
+              SLAM), les réalisations de ce portfolio qui l’illustrent.</span>
+            <span lang="en">The BTS SIO requires a portfolio that traces my pathway and states, for
+              each achievement, the <strong>skills involved</strong>. Here is the summary: for each
+              skill of the three blocks of the framework (E4, E5 and E6 exams, SLAM option), the
+              achievements in this portfolio that illustrate it.</span>
+          </p>
+          <div class="bts-block">
+            <h3>
+              <span lang="fr">Bloc 1 · Support et mise à disposition de services informatiques</span>
+              <span lang="en">Block 1 · Support and provision of IT services</span>
+              <small>E4</small>
+            </h3>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Gérer le patrimoine informatique</span>
+                <span lang="en">Manage IT assets</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="https://github.com/ocenalang" target="_blank" rel="noopener">GitHub</a>
+                <a class="chip" href="#competences"><span lang="fr">Parc informatique :
+                  compétences</span><span lang="en">IT fleet: skills</span></a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Répondre aux incidents et aux demandes d’assistance et d’évolution</span>
+                <span lang="en">Respond to incidents and to support and change requests</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#ludik">LUDIK</a>
+                <a class="chip" href="#competences"><span lang="fr">Dépannage
+                  informatique</span><span lang="en">IT troubleshooting</span></a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Développer la présence en ligne de l’organisation</span>
+                <span lang="en">Develop the organisation’s online presence</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#ludik">LUDIK</a>
+                <a class="chip" href="#p-remix">Loups-Garous REMIX</a>
+                <a class="chip" href="#p-hokusai">Hokusai Art</a>
+                <a class="chip" href="#p-nosfilms">NosFilms</a>
+                <a class="chip" href="#p-fna">Five Night Attack</a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Travailler en mode projet</span>
+                <span lang="en">Work in project mode</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#ludik">LUDIK</a>
+                <a class="chip" href="#p-aetherion">Aetherion Rise</a>
+                <a class="chip" href="#engagement">Relaxlamp</a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Mettre à disposition des utilisateurs un service informatique</span>
+                <span lang="en">Provide users with an IT service</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#ludik">LUDIK</a>
+                <a class="chip" href="#p-loup-garou"><span lang="fr">Loup-Garou
+                  (Python)</span><span lang="en">Werewolf tool (Python)</span></a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Organiser son développement professionnel</span>
+                <span lang="en">Organise one’s professional development</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#veille"><span lang="fr">Veille
+                  technologique</span><span lang="en">Technology watch</span></a>
+                <a class="chip" href="#parcours"><span lang="fr">Certifications</span><span lang="en">Certifications</span></a>
+                <a class="chip" href="#home"><span lang="fr">Ce portfolio</span><span lang="en">This portfolio</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="bts-block">
+            <h3>
+              <span lang="fr">Bloc 2 · Conception et développement d’applications (option SLAM)</span>
+              <span lang="en">Block 2 · Application design and development (SLAM option)</span>
+              <small>E5</small>
+            </h3>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Concevoir et développer une solution applicative</span>
+                <span lang="en">Design and develop an application solution</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#p-loup-garou"><span lang="fr">Loup-Garou
+                  (Python)</span><span lang="en">Werewolf tool (Python)</span></a>
+                <a class="chip" href="#ludik">LUDIK</a>
+                <a class="chip" href="#p-aetherion">Aetherion Rise</a>
+                <a class="chip" href="#p-fna">Five Night Attack</a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Assurer la maintenance corrective ou évolutive d’une solution applicative</span>
+                <span lang="en">Provide corrective or evolutive maintenance of an application</span>
+              </div>
+              <div class="r"><a class="chip" href="#ludik">LUDIK</a></div>
+            </div>
+            <div class="bts-row">
+              <div class="c"><span lang="fr">Gérer les données</span><span lang="en">Manage data</span></div>
+              <div class="r">
+                <a class="chip" href="#ludik">LUDIK</a>
+                <a class="chip" href="#competences"><span lang="fr">MCD / MLD /
+                  SQL</span><span lang="en">MCD / MLD / SQL</span></a>
+              </div>
+            </div>
+          </div>
+          <div class="bts-block">
+            <h3>
+              <span lang="fr">Bloc 3 · Cybersécurité des services informatiques</span>
+              <span lang="en">Block 3 · Cybersecurity of IT services</span>
+              <small>E6</small>
+            </h3>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Protéger les données à caractère personnel</span>
+                <span lang="en">Protect personal data</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#competences"><span lang="fr">Sensibilisation au
+                  RGPD</span><span lang="en">GDPR awareness</span></a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Préserver l’identité numérique de l’organisation</span>
+                <span lang="en">Preserve the organisation’s digital identity</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#home"><span lang="fr">Ce portfolio</span><span lang="en">This portfolio</span></a>
+                <a class="chip" href="https://github.com/ocenalang" target="_blank" rel="noopener">GitHub</a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Sécuriser les équipements et les usages des utilisateurs</span>
+                <span lang="en">Secure equipment and users’ practices</span>
+              </div>
+              <div class="r">
+                <a class="chip" href="#competences"><span lang="fr">Réseaux &amp;
+                  sécurité</span><span lang="en">Networks &amp; security</span></a>
+              </div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Garantir la disponibilité, l’intégrité et la confidentialité des
+                  services et des données face aux cyberattaques</span>
+                <span lang="en">Ensure the availability, integrity and confidentiality of services
+                  and data against cyberattacks</span>
+              </div>
+              <div class="r"><a class="chip" href="#competences">Firewall · Cloud</a></div>
+            </div>
+            <div class="bts-row">
+              <div class="c">
+                <span lang="fr">Assurer la cybersécurité d’une solution applicative et de son développement</span>
+                <span lang="en">Ensure the cybersecurity of an application and of its development</span>
+              </div>
+              <div class="r">
+                <span class="chip pending"><span lang="fr">En cours de
+                  formation</span><span lang="en">Covered during my course</span></span>
+              </div>
+            </div>
+          </div>
+          <p class="center muted petit">
+            <span lang="fr">Formation en cours (2025-2027) : cette synthèse se complète au fil des
+              projets et des stages.</span>
+            <span lang="en">Course in progress (2025-2027): this summary grows with each project and internship.</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- Mon CV -->
+
+      <section id="cv" class="section sec-img bg3">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Mon CV</span><span lang="en">My CV</span></h2>
+          <div class="row mt46">
+            <div class="col-md-5">
+              <a class="cv-preview" href="docs/CV-Oceane-Langlet.pdf" target="_blank" rel="noopener" data-fr-aria-label="Ouvrir mon CV en PDF" data-en-aria-label="Open my CV as a PDF" aria-label="Ouvrir mon CV en PDF">
+
+                <img src="images/cv-apercu.webp" width="910" height="1287" loading="lazy" data-fr-alt="Aperçu de mon CV" data-en-alt="Preview of my CV" alt="Aperçu de mon CV">
+
+                </a>
+            </div>
+            <div class="col-md-7">
+              <h3 class="mt0">
+                <span lang="fr">Étudiante développeuse informatique</span>
+                <span lang="en">Computer science student developer</span>
+              </h3>
+              <p>
+                <span lang="fr">À la recherche d’une alternance pour 2027-2028 dans le développement
+                  informatique : création de sites web, développement Full Stack.</span>
+                <span lang="en">Looking for a work-study placement for 2027-2028 in software
+                  development: website creation, Full Stack development.</span>
+              </p>
+              <ul class="cv-sum">
+                <li>
+                  <span lang="fr"><strong>BTS SIO SLAM</strong> (2025-2027, en cours) · Bac Pro
+                    ASSP, mention Très Bien (2025)</span>
+                  <span lang="en"><strong>BTS SIO SLAM</strong> (2025-2027, ongoing) · Bac Pro ASSP,
+                    highest honours (2025)</span>
+                </li>
+                <li>
+                  <span lang="fr"><strong>Développement</strong> : C, Java, Python, HTML, CSS, PHP, SQL, MCD / MLD</span>
+                  <span lang="en"><strong>Development</strong>: C, Java, Python, HTML, CSS, PHP, SQL, MCD / MLD</span>
+                </li>
+                <li>
+                  <span lang="fr"><strong>Réseaux &amp; cybersécurité</strong> : parc informatique,
+                    serveurs, virtualisation, LAN / WAN / SD-WAN, firewall, cloud</span>
+                  <span lang="en"><strong>Networks &amp; cybersecurity</strong>: IT fleet, servers,
+                    virtualisation, LAN / WAN / SD-WAN, firewall, cloud</span>
+                </li>
+                <li>
+                  <span lang="fr"><strong>Outils</strong> : Git / GitHub, Claude Code, Antigravity, IA</span>
+                  <span lang="en"><strong>Tools</strong>: Git / GitHub, Claude Code, Antigravity, AI</span>
+                </li>
+                <li>
+                  <span lang="fr"><strong>Stage informatique</strong> : LUDIK (2026), mise à jour de site web</span>
+                  <span lang="en"><strong>IT internship</strong>: LUDIK (2026), website update</span>
+                </li>
+                <li>
+                  <span lang="fr"><strong>Certifications</strong> : Voltaire (en cours), IA moderne,
+                    Cisco Linux, PIX, SST · Anglais B2</span>
+                  <span lang="en"><strong>Certifications</strong>: Voltaire (ongoing), modern AI,
+                    Cisco Linux, PIX, SST · English B2</span>
+                </li>
+              </ul>
+              <p>
+                <a class="btn-o solid" href="docs/CV-Oceane-Langlet.pdf" download><span lang="fr">Télécharger
+                  le CV (PDF)</span><span lang="en">Download CV (PDF)</span></a>
+                <a class="btn-o" href="docs/CV-Oceane-Langlet.pdf" target="_blank" rel="noopener"><span lang="fr">Ouvrir
+                  dans un onglet</span><span lang="en">Open in a tab</span></a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+
+      <section id="contact" class="section sec-solid">
+        <div class="container">
+          <h2 class="sec-title"><span lang="fr">Me contacter</span><span lang="en">Contact me</span></h2>
+          <p class="sec-lead">
+            <span lang="fr">Une question, une opportunité d’alternance, l’envie d’échanger sur un
+              projet ? Écrivez-moi.</span>
+            <span lang="en">A question, a work-study opportunity, or just want to talk about a project? Write to me.</span>
+          </p>
+          <div class="center contact-bloc">
+            <p>
+              <a class="btn-o solid" href="mailto:langletoce@gmail.com"><span lang="fr">M’écrire un
+                e-mail</span><span lang="en">Send me an email</span></a>
+            </p>
+            <address>
+              <p class="contact-ligne">
+                <span class="etiquette"><span lang="fr">E-mail</span><span lang="en">Email</span></span>
+                <a href="mailto:langletoce@gmail.com">langletoce@gmail.com</a>
+              </p>
+              <p class="contact-ligne">
+                <span class="etiquette">GitHub</span>
+                <a href="https://github.com/ocenalang" target="_blank" rel="noopener">github.com/ocenalang</a>
+              </p>
+              <p class="contact-ligne">
+                <span class="etiquette"><span lang="fr">Secteur</span><span lang="en">Area</span></span>
+                69830
+              </p>
+            </address>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page : remerciements -->
+
+    <footer class="sec-img bg1">
+      <div class="container">
+        <div class="thanks">
+          <h3><span lang="fr">Merci !</span><span lang="en">Thank you!</span></h3>
+          <p>
+            <span lang="fr">Ma sincère gratitude à toutes les personnes qui m’accompagnent dans ce
+              parcours, et merci de l’intérêt porté à mon profil.</span>
+            <span lang="en">My sincere thanks to everyone who supports me on this journey, and thank
+              you for your interest in my profile.</span>
+          </p>
+          <div class="chips">
+            <span class="chip soft"><span lang="fr">Mes professeurs de BTS
+              SIO</span><span lang="en">My BTS SIO teachers</span></span>
+            <span class="chip soft">GEM L’Escampette</span>
+            <span class="chip soft"><span lang="fr">Mes maîtres de stage</span><span lang="en">My
+              internship tutors</span></span>
+            <span class="chip soft"><span lang="fr">Ma famille</span><span lang="en">My family</span></span>
+            <span class="chip soft"><span lang="fr">Mes amis</span><span lang="en">My friends</span></span>
+          </div>
+        </div>
+        <p>
+          <span lang="fr">Portfolio d’Océane Langlet · BTS SIO option SLAM · 2025-2027</span>
+          <span lang="en">Portfolio of Océane Langlet · BTS SIO, SLAM option · 2025-2027</span>
+        </p>
+        <p class="muted">
+          <a href="docs/CV-Oceane-Langlet.pdf" download><span lang="fr">Mon CV</span><span lang="en">My CV</span></a>
+          ·
+          <a href="https://github.com/ocenalang" target="_blank" rel="noopener">GitHub</a>
+          ·
+          <a href="mailto:langletoce@gmail.com"><span lang="fr">E-mail</span><span lang="en">Email</span></a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Le JavaScript du site -->
+    <script src="js/main.js">
+
+    </script>
+  </body>
+</html>
